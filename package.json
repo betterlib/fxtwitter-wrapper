@@ -9,13 +9,13 @@
     "wrapper",
     "api"
   ],
-  "homepage": "https://github.com/otnc/fxtwitter-wrapper#readme",
+  "homepage": "https://github.com/betterlib/fxtwitter-wrapper#readme",
   "bugs": {
-    "url": "https://github.com/otnc/fxtwitter-wrapper/issues"
+    "url": "https://github.com/betterlib/fxtwitter-wrapper/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/otnc/fxtwitter-wrapper.git"
+    "url": "git+https://github.com/betterlib/fxtwitter-wrapper.git"
   },
   "license": "MIT",
   "author": "otoneko.",

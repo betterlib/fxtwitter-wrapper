@@ -1,8 +1,8 @@
 # fxtwitter
 
 [![npm](https://img.shields.io/npm/v/fxtwitter)](https://www.npmjs.com/package/fxtwitter)
-[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/otnc/fxtwitter-wrapper/ci.yml?branch=main)](https://github.com/otnc/fxtwitter-wrapper/actions)
-[![GitHub](https://img.shields.io/github/license/otnc/fxtwitter-wrapper)](https://github.com/otnc/fxtwitter-wrapper/blob/main/LICENSE)
+[![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/betterlib/fxtwitter-wrapper/ci.yml?branch=main)](https://github.com/betterlib/fxtwitter-wrapper/actions)
+[![GitHub](https://img.shields.io/github/license/betterlib/fxtwitter-wrapper)](https://github.com/betterlib/fxtwitter-wrapper/blob/main/LICENSE)
 [![Node](https://img.shields.io/node/v/fxtwitter)](https://www.npmjs.com/package/fxtwitter)
 
 Typed wrapper for the [FxTwitter](https://github.com/FxEmbed/FxEmbed) API.
